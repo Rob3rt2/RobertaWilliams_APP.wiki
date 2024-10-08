@@ -1,0 +1,1 @@
+## Descrição do desenvolvimento do aplicativo, adicionar códigos e explicar os mesmos.
