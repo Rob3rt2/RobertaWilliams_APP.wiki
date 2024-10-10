@@ -14,7 +14,7 @@ imagens e explicações do protótipo do aplicativo
 
 <img width="250" src="https://github.com/user-attachments/assets/b5eaf955-adb1-44c4-98a3-65774e7a3f32">
 
-- A tela de empresas segue o mesmo padrão da tela dos jogos, com texto no inicio representando a presente pagina e widgets de textos para falar sobre as empresas já trabalhadas pela profissional, junto dos widgets de texto abaixo ou acima seguira com uma imagem representando o respectivo assunto.
+- A tela de empresas segue o mesmo padrão da tela dos jogos, com texto no inicio representando a presente pagina e widgets de textos para falar sobre as empresas já trabalhadas pela profissional, junto dos widgets de texto abaixo ou acima seguira com uma imagem representando o respectivo assunto. Ao lado do nome das empresas contém um widget de imagem com uma foto da logo da empresa
 
 ## Tela Biografia
 
