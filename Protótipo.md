@@ -14,10 +14,10 @@ imagens e explicações do protótipo do aplicativo
 
 <img width="250" src="https://github.com/user-attachments/assets/b5eaf955-adb1-44c4-98a3-65774e7a3f32">
 
-- A tela de empresas segue o mesmo padrão da tela dos jogos, com texto no inicio representando a presente pagina e widgets de textos para falar sobre as empresas já trabalhadas pela profissional, junto dos widgets de texto abaixo ou acima seguira com uma imagem representando o respectivo assunto. Ao lado do nome das empresas contém um widget de imagem com uma foto da logo da empresa
+- A tela de empresas segue o mesmo padrão da tela dos jogos, com texto no inicio representando a presente pagina e widgets de textos para falar sobre as empresas já trabalhadas pela profissional, junto dos widgets de texto abaixo ou acima seguira com uma imagem representando o respectivo assunto. Ao lado do nome das empresas contém um widget de imagem com uma foto da logo da empresa.
 
 ## Tela Biografia
 
 <img width ="260" src="https://github.com/user-attachments/assets/0b5c3c85-1dd9-4985-95ff-fc4b3eb72704">
 
-- Tela de Biografia como todos as outras vai no mesmo padrão, caixas de texto com as informações da desenvolvedora e seguida de imagens nas laterais ou abaixo do texto. Sempre acima as telas contém a seta para voltar ao menu ou pagina anterior
+- Tela de Biografia como todos as outras vai no mesmo padrão, caixas de texto com as informações da desenvolvedora e seguida de imagens nas laterais ou abaixo do texto. Sempre acima as telas contém a seta para voltar ao menu ou pagina anterior.
