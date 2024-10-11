@@ -1,1 +1,11 @@
 # Historia
+
+## O inicio
+
+- Aos seus 19 anos Roberta Williams e seu marido Ken Williams de 18 anos terminavam seus papeis tradicionais sociais da década de 70's. Ken como um experimento programador, ia indo em diferentes empregos e diferentes  companhias para trazer a sua família uma boa vida e um ótimo sustento enquanto Roberta ficava em casa mantendo a ordem e cuidando dos dois filhos até que um dia Ken chegou em casa com um computador introduzindo assim Roberta a este mundo tecnológico e criativo.
+
+## Os Jogos
+
+- Com a chegada do computador em casa, Roberta se viu obcecada por uma jogo de ficção interativa chamado Colossal Cave Adventures. ela em si não ligava tanto para tecnologia mas se fissurou no jogo de forma que ignorava as tarefas domesticas e seu próprio filho de apenas 8 meses. Essa obsessão continuou até o momento que sugeriu a Ken a criação de um jogo com atmosfera e temas inspirados nas obras de Agatha Christie, por conta de seu amor pela literatura ainda foi ambiciosa e imaginava um jogo não só com texto mas imagens interativas
+
+## Mystery House 
