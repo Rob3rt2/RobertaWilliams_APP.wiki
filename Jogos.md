@@ -23,6 +23,33 @@
 
 # King Quest
 
+## Contexto
+- King Quest é o jogo que deu a partida para os jogos de gênero adventura que futuramente se tornariam os point and click. 
+
+## Historia
+- com base na historia também criada por Roberta Williams, The Wizard and the Princess: Adventure in Serenia.
+
+
+<img width = "400" src ="https://github.com/user-attachments/assets/b29d51ce-fa9f-4b5f-937c-bfbe098f68e7">
+
+
+- A historia do jogo é simples o jogador tem objetivo de salvar o reino de Daventry e resgatar a princesa Dahlia.
+
+<img width ="400" src ="https://github.com/user-attachments/assets/576572a3-55fc-48a2-af65-61795c8a3698">
+
+
+## Mecanicas
+
+- diferente dos primeiros jogos, King Quest tem mais de 16 cores na tela, deixando o jogo cada vez mais detalhado, além de animações mostrando o resultado das ações do jogador.
+
+<img Width ="400" src ="https://github.com/user-attachments/assets/719f39e1-8b95-40cd-8f04-427c00963868">
+
+
+- Como mecanica principal o jogo continha comandos simples para realizarem suas ações como nos jogos antigos, porém, desta vez com mais detalhes e animações para resolver os quebra-cabeças.
+
+<img width="400" src="https://github.com/user-attachments/assets/ad71c4ad-3982-4180-b674-d2fe29b8a28a">
+
+
 # Phantasmagoria
 
 # King Quest IV
