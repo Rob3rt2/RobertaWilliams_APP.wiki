@@ -1,0 +1,1 @@
+ - Biografia Roberta (arrumar link) https://www.overloadr.com.br/especiais/2020/3/historia-roberta-williams-sierra-marginalizacao-mulheres-videogames
