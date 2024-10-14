@@ -14,6 +14,8 @@
 
 ## A Rainha dos Adventures
 
-- Com o passar do tempo e também com o lançamento de mystery house,  Roberta começou a ficar conhecida como a Rainha dos Adventures, após mystery house, Ken e Roberta Fundaram a Sierra On-Line vinda da On-Line Systemns empresa já fundada por Ken meses antes de lançarem Mystery house, Ken abandonou o trabalho e então o casal se mudou para Oakhurst um comunidade rural na Califórnia onde lá sediaram a Sierra que em 1983 já contava com 130 funcionários. Durante esse tempo a Sierra criava ainda mais jogos como King's Quest 
+- Com o passar do tempo e também com o lançamento de mystery house,  Roberta começou a ficar conhecida como a Rainha dos Adventures, após mystery house, Ken e Roberta Fundaram a Sierra On-Line vinda da On-Line Systemns empresa já fundada por Ken meses antes de lançarem Mystery house, Ken abandonou o trabalho e então o casal se mudou para Oakhurst um comunidade rural na Califórnia onde lá sediaram a Sierra que em 1983 já contava com 130 funcionários. Durante esse tempo a Sierra criava ainda mais jogos como King's Quest, Phantasmagoria um jogo de terror feito em CD-ROm sendo um dos primeiros a usar um ser humano como personagem principal e também temos King's Quest IV o primeiro jogo com protagonista feminina tendo mais de  35% a 40% do publico composto por mulheres.
+
+
 
 
