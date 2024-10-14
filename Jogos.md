@@ -25,4 +25,4 @@
 
 # Phantasmagoria
 
-# king Quest IV
+# King Quest IV
