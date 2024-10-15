@@ -2,6 +2,8 @@
 
 - Jogo produzido por Roberta Williams e seu marido ken Wiliiams, lançado em 1980
 
+<img width ="300" src = "https://github.com/user-attachments/assets/f5a411cb-a584-47ff-b200-feacd802c2d0">
+
 ## Contexto
 - Mystery House é o primeiro jogo adventure grafico da historia, projetado por Roberta Williams, esse jogo revolucionou os jogos da época, sendo produzido de forma domestica e inacreditvael.
 
@@ -26,6 +28,9 @@
 # King Quest
 
 - Jogo produzido pela Sierra Entertainment com projetado pro Roberta Williams, lançado em 1984
+
+<img width = "400" src = "https://github.com/user-attachments/assets/2d409a12-a472-43c3-80df-30b81cbd2fdc">
+
 ## Contexto
 - King Quest é o jogo que deu a partida para os jogos de gênero adventura que futuramente se tornariam os point and click. 
 
