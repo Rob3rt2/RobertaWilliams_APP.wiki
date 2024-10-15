@@ -91,3 +91,32 @@
 
 
 # King Quest IV
+
+- King's Quest IV é o quarto jogo da franquia deseenvolvido pela Sierra Enterteainment e projetado por Roberta Williams
+
+<img width ="400" src= "https://github.com/user-attachments/assets/98396064-8ba6-4f8a-9a78-500e8535a2ab">
+
+## Contexto
+
+- King's Quest IV se tornou um grande marco da historia dos jogos por seguir a linha de ser um dos primeiros jogos a ter uma protagonista mulher em uma grande jornada, como já dito algo nem um pouco comum para a época. Como a maioria dos jogos produzidos por Roberta esse também foi um dos que explorava uma parte que não ligavam muito, mas que quando feito se tornava um fenômeno.
+
+<img width ="300" src = "https://github.com/user-attachments/assets/b102ff32-ba92-48b7-bd0d-ec1ed825df8e">
+
+
+## Hisotria
+
+- O jogo conta com a historia da Princesa Rosella que decide ir em uma aventura para encontrar uma fruta magica que salvara seu pai o rei Graham que sofre de uma grave doença aparentemente sem cura. Roselça então com ajuda de algumas fadas vai para o reino misterioso de Tamir em busca da fruta magica.
+
+<img width="400" src ="https://github.com/user-attachments/assets/7e5b1f50-bd35-4dd5-ad76-f35dc88bed55">
+
+
+## Mecanicas 
+
+- As mecanicas do jogo ainda são simples, o jogador se move com o toque na tela em determinado local, ao se aproximar de algo, através de um comando básico ele pode ter suas ações com falar, abrir alguma porta e entre outras ações.
+
+<img width = "400" src ="https://github.com/user-attachments/assets/eff82293-e7d9-43ab-a626-32767ddf9184">
+
+
+- o Jogo tem bastantes cenas de diálogos com personagens, além de uma qualidade gráfica bem alta em comparação a algumas outras produções, contando com bastante detalhes e cores bem vibrantes.
+
+<img width = "400"  src = "https://github.com/user-attachments/assets/7b9b38a7-c3f6-4bf6-8a4a-ec9892457609">
