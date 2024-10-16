@@ -63,3 +63,15 @@ imagens e explicações do protótipo do aplicativo
 <img width ="260" src="https://github.com/user-attachments/assets/0b5c3c85-1dd9-4985-95ff-fc4b3eb72704">
 
 - Tela de Biografia como todos as outras vai no mesmo padrão, caixas de texto com as informações da desenvolvedora e seguida de imagens nas laterais ou abaixo do texto. Sempre acima as telas contém a seta para voltar ao menu ou pagina anterior.
+
+### AppBar
+
+- Localizado na parte superior da tela, terá junto um botão para voltar para pagina anterior e um texto para situar a pagina que o usuário esta.
+
+### Text
+
+- o Texto será o widget mais presente na aplicação juntos das imagens. Texto estará localizado desde a AppBar para identificar a tela até o texto que acompanhara a pesquisa sobre a designer de jogos. Além disso o texto ficara em diferentes formatações permitindo um controle a mais sobre a aplicação do texto.
+
+### Image
+
+- As imagnes serão usadas para mostrar fotos da designer além também de seus projetos, empresas e tudo o que a envolve
