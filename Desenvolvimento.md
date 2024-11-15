@@ -17,6 +17,9 @@
 
 
 ## Tela Biografia
+- (escrever desenvolvimento)
 ## Tela Empresa
+- (escrever desenvolvimento)
 ## Tela Jogos
+- (escrever desenvolvimento)
 
